@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="insert"></div>
+</body>
+<script>
+   const insert = document.querySelector(".insert")
+
+   window.addEventListener("keydown",(e) =>{
+    for (let i = 0; i < 10; i++) {
+    let pr = insert.innerHTML = `<h1>you press key : ${(e.key)} and code is : ${(e.keyCode)} </h1>`
+        console.log(pr)
+    }
+
+
+console.log(e.keyCode)
+   })
+</script>
+</html>

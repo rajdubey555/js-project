@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart ToDo App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <main class="app">
+    <header class="app-header">
+      <p class="eyebrow">Personal Productivity</p>
+      <h2>Smart To-Do List</h2>
+    </header>
+
+    <form id="taskForm">
+      <input type="hidden" id="editId">
+
+      <div class="form-grid">
+        <input type="text" id="title" placeholder="Task title">
+        <input type="text" id="description" placeholder="Description">
+      </div>
+
+      <div class="form-grid controls-grid">
+        <select id="priority">
+          <option value="low">Low Priority</option>
+          <option value="medium">Medium Priority</option>
+          <option value="high">High Priority</option>
+        </select>
+
+        <input type="date" id="dueDate">
+      </div>
+
+      <button type="submit">Save Task</button>
+    </form>
+
+    <section class="toolbar">
+      <input type="text" id="searchInput" placeholder="Search task...">
+
+      <div class="toolbar-row">
+        <select id="sortSelect">
+          <option value="">Sort</option>
+          <option value="date">By Due Date</option>
+          <option value="priority">By Priority</option>
+        </select>
+
+        <div class="filters">
+          <button data-filter="all" class="active">All</button>
+          <button data-filter="pending">Pending</button>
+          <button data-filter="completed">Completed</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="counter">
+      <span>Total: <strong id="totalCount">0</strong></span>
+      <span>Completed: <strong id="completedCount">0</strong></span>
+      <span>Pending: <strong id="pendingCount">0</strong></span>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <button id="clearCompleted">Clear Completed</button>
+  </main>
+<script src="script.js"></script>
+</body>
+</html>
